@@ -20,7 +20,7 @@ chmod +x setup-dotnet-project.sh
 ```bash
 ./setup-dotnet-project.sh
 ```
-4. Ouvrir le dossier généré dans VS Code. 
+4. Ouvrir projet dans VS Code.
 Se placer dans le répertoire du nouveau projet puis :
 ```bash
 code .
