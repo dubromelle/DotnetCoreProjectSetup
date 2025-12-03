@@ -25,8 +25,9 @@ Se placer dans le répertoire du nouveau projet puis :
 ```bash
 code .
 ```
+**Tout sera prêt pour le débogage !**
 
-**Attention :** Lors de la première ouverture du projet dans VsCode, il faut attendre que les dossier « ./bin » soit bien généré avant de commencer à débugger (message « processing namespace in background » en bas à gauche de VS Code dans « Projects ». Cela ne dure que quelques secondes).
+**Attention :** Lors de la première ouverture du projet dans VsCode, il faut attendre que le dossier « ./bin » soit bien généré avant de commencer à débugger (message « processing namespace in background » en bas à gauche de VS Code dans « Projects ». Cela ne dure que quelques secondes).
 
 ## Pour exécuter le projet dans le terminal linux
 Placez-vous dans le dossier du projet et exécutez la commande : 
